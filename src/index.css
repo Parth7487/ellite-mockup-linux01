@@ -667,6 +667,10 @@
   from { transform: scaleX(0); }
   to   { transform: scaleX(1); }
 }
+@keyframes scan {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100%); }
+}
 .featured-dot__chassis {
   font-family: var(--font-mono) !important;
   font-size: 11px !important;
