@@ -12,6 +12,7 @@ import CartDrawer from './components/CartDrawer';
 import { InteractiveCarExplorer } from './components/InteractiveCarExplorer';
 import { ModelFinder } from './components/ModelFinder';
 import { AboutUs } from './components/AboutUs';
+import { StoreMap } from './components/StoreMap';
 import { 
   ShoppingBag, 
   Search, 
@@ -3193,6 +3194,9 @@ export default function App() {
         onRemoveItem={handleRemoveCartItem}
         onClearCart={() => setCart([])}
       />
+
+      {/* Global Interactive Store Map */}
+      <StoreMap />
 
       {/* DETAILED STORE FOOTER — Styled identically to the theme export */}
       <footer className="mt-20 border-t border-neutral-900 bg-[#070708] pt-16 pb-8 text-neutral-400">
